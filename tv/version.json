@@ -1,6 +1,6 @@
 {
-  "versionName": "0.1.6",
-  "versionCode": 7,
-  "url": "https://raw.githubusercontent.com/palantrix-app/antrix-repo/main/tv/palantrix-tv-0.1.6.apk",
-  "notes": "El logo de PalAntriX en el menú y en el icono de la tele."
+  "versionName": "0.2.0",
+  "versionCode": 8,
+  "url": "https://raw.githubusercontent.com/palantrix-app/antrix-repo/main/tv/palantrix-tv-0.2.0.apk",
+  "notes": "Clon visual de PalAntriX Kodi: mismo menú superior con el logo, misma cabecera del título enfocado, mismas filas de pósters con borde azul y zoom, misma ficha. Mismo reproductor."
 }
