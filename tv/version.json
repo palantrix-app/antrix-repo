@@ -1,6 +1,6 @@
 {
-  "versionName": "0.1.4",
-  "versionCode": 5,
-  "url": "https://raw.githubusercontent.com/palantrix-app/antrix-repo/main/tv/palantrix-tv-0.1.4.apk",
-  "notes": "El mando ya se mueve por el menú: arriba para subir a Inicio/Películas/Series/Ajustes, derecha e izquierda entre secciones. En Ajustes ya se ve la versión real instalada."
+  "versionName": "0.1.5",
+  "versionCode": 6,
+  "url": "https://raw.githubusercontent.com/palantrix-app/antrix-repo/main/tv/palantrix-tv-0.1.5.apk",
+  "notes": "Un clic entra en la sección. El menú cabe entero como en Kodi. Menú de reproducción propio: Pausa, -10 s, +10 s, Parar y barra de progreso."
 }
