@@ -2,5 +2,5 @@
   "versionName": "0.1.5",
   "versionCode": 6,
   "url": "https://raw.githubusercontent.com/palantrix-app/antrix-repo/main/tv/palantrix-tv-0.1.5.apk",
-  "notes": "Un clic entra en la sección. El menú cabe entero como en Kodi. Menú de reproducción propio: Pausa, -10 s, +10 s, Parar y barra de progreso."
+  "notes": "Un clic entra en la sección. El menú cabe entero como en Kodi. Menú de reproducción propio: Pausa, -10 s, +10 s, Parar y barra de progreso. IMPORTANTE: esta versión hay que instalarla después de desinstalar la anterior (cambio de firma); luego las actualizaciones ya funcionarán solas."
 }
