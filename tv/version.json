@@ -1,6 +1,6 @@
 {
-  "versionName": "0.1.3",
-  "versionCode": 4,
-  "url": "https://raw.githubusercontent.com/palantrix-app/antrix-repo/main/tv/palantrix-tv-0.1.3.apk",
-  "notes": "Ahora también se instala en el móvil, no solo en la TV."
+  "versionName": "0.1.4",
+  "versionCode": 5,
+  "url": "https://raw.githubusercontent.com/palantrix-app/antrix-repo/main/tv/palantrix-tv-0.1.4.apk",
+  "notes": "El mando ya se mueve por el menú: arriba para subir a Inicio/Películas/Series/Ajustes, derecha e izquierda entre secciones. En Ajustes ya se ve la versión real instalada."
 }
