@@ -1,1 +1,1 @@
-{"notes":"Fire Stick startup fix (thread-safe caches, sequential preload) + trailer embed fixes: captions off, 240p, auto-resume on stall.","url":"https://raw.githubusercontent.com/palantrix-app/antrix-repo/main/tv/palantrix-tv-0.2.46.apk","versionCode":54,"versionName":"0.2.46"}
+{"notes":"Trailer freeze watchdog: polls playback position every 2s, resumes from 2s earlier when frozen >5s or buffering >10s, max 3 tries.","url":"https://raw.githubusercontent.com/palantrix-app/antrix-repo/main/tv/palantrix-tv-0.2.47.apk","versionCode":55,"versionName":"0.2.47"}
