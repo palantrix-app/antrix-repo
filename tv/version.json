@@ -1,1 +1,1 @@
-{"notes":"Tráilers con el formato ligero de móvil, sin subtítulos, y recarga automática si el reproductor se para.","url":"https://raw.githubusercontent.com/palantrix-app/antrix-repo/main/tv/palantrix-tv-0.2.44.apk","versionCode":52,"versionName":"0.2.44"}
+{"notes":"Fire Stick startup fix (thread-safe caches, sequential preload) + trailer embed fixes: captions off, 240p, auto-resume on stall.","url":"https://raw.githubusercontent.com/palantrix-app/antrix-repo/main/tv/palantrix-tv-0.2.46.apk","versionCode":54,"versionName":"0.2.46"}
